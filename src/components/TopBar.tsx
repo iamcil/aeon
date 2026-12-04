@@ -69,33 +69,16 @@ export function TopBar({
           <Menu className="w-4 h-4" />
         </button>
 
-        <div className="flex lg:hidden h-7 w-7 items-center justify-center rounded-lg bg-black border border-neutral-800/80 p-1 shrink-0">
-          <img
-            src="/assets/aeon-logo.svg"
-            alt="Aeon logo"
-            className="h-full w-full object-contain"
-          />
-        </div>
-
         {sidebarCollapsed && (
-          <>
-            <button
-              type="button"
-              onClick={onExpandSidebar}
-              className="hidden lg:inline-flex p-1.5 -ml-1.5 rounded-xl text-neutral-500 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
-              aria-label="Expand sidebar"
-              title="Expand sidebar (B)"
-            >
-              <PanelLeftOpen className="w-4 h-4" />
-            </button>
-            <div className="hidden lg:flex h-7 w-7 items-center justify-center rounded-lg bg-black border border-neutral-800/80 p-1 shrink-0">
-              <img
-                src="/assets/aeon-logo.svg"
-                alt="Aeon logo"
-                className="h-full w-full object-contain"
-              />
-            </div>
-          </>
+          <button
+            type="button"
+            onClick={onExpandSidebar}
+            className="hidden lg:inline-flex p-1.5 -ml-1.5 rounded-xl text-neutral-500 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+            aria-label="Expand sidebar"
+            title="Expand sidebar (B)"
+          >
+            <PanelLeftOpen className="w-4 h-4" />
+          </button>
         )}
 
         <button

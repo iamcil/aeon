@@ -111,7 +111,7 @@ function runTauri(args: string[], dryRun: boolean): void {
   if (fs.existsSync(tauriEntry)) {
     runStep(process.execPath, [tauriEntry, ...args], dryRun);
   } else {
-    runStep('bunx', ['tauri', ...args], dryRun);
+    runStep('npx', ['tauri', ...args], dryRun);
   }
 }
 
@@ -199,7 +199,7 @@ function main(): void {
     if (fs.existsSync(viteEntry)) {
       runStep(process.execPath, [viteEntry, 'build'], dryRun);
     } else {
-      runStep('bunx', ['vite', 'build'], dryRun);
+      runStep('npx', ['vite', 'build'], dryRun);
     }
     return;
   }

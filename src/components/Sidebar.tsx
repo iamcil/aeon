@@ -107,16 +107,9 @@ export function Sidebar({
 
   const renderContent = (isMobileDrawer: boolean) => (
     <div className="flex h-full w-[260px] flex-col bg-neutral-50 dark:bg-[#0f0f0f] border-r border-neutral-200 dark:border-neutral-800 select-none">
-      {/* Brand Lockup + Collapse Button */}
+      {/* Brand Title + Collapse Button */}
       <div className="flex h-14 items-center justify-between px-5 border-b border-neutral-200 dark:border-neutral-800 shrink-0">
-        <div className="flex items-center gap-2.5 min-w-0">
-          <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-black border border-neutral-800/80 p-1 shrink-0">
-            <img
-              src="/assets/aeon-logo.svg"
-              alt="Aeon logo"
-              className="h-full w-full object-contain"
-            />
-          </div>
+        <div className="flex items-center min-w-0">
           <span className="font-display text-lg font-semibold tracking-tight text-neutral-900 dark:text-white whitespace-nowrap">
             Aeon
           </span>

@@ -5,13 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
-    "build": "bun run scripts/build.ts",
+    "build": "tsx scripts/build.ts",
     "start": "node server.ts",
     "preview": "vite preview",
-    "clean": "bun run scripts/clean.ts",
+    "clean": "tsx scripts/clean.ts",
     "lint": "tsc --noEmit",
     "tauri:dev": "cargo tauri dev",
-    "tauri:build": "bun run scripts/build.ts --target .deb,.appimage"
+    "tauri:build": "tsx scripts/build.ts --target .deb,.appimage"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
